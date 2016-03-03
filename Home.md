@@ -1,6 +1,6 @@
-Maven Repos
-http://mvnrepository.com/
+### Maven Repos
+* http://mvnrepository.com/
 
-Material Design 十大开源项目
-http://www.csdn.net/article/2014-11-21/2822753-material-design-libs/1
-http://www.csdn.net/article/2014-11-21/2822753-material-design-libs/2
+### Material Design 十大开源项目
+* http://www.csdn.net/article/2014-11-21/2822753-material-design-libs/1
+* http://www.csdn.net/article/2014-11-21/2822753-material-design-libs/2
