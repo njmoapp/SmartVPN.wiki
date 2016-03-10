@@ -7,3 +7,7 @@
 
 ### Shadowsocks-manyuser
 * https://github.com/mengskysama/shadowsocks/tree/manyuser
+
+### Icon Generator
+* https://romannurik.github.io
+* https://design.google.com/icons/
