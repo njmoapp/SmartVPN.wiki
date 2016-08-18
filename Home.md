@@ -14,3 +14,6 @@
 
 ### Font Downloading Site
 * http://www.ffonts.net/
+
+### iocard module fix
+remove library folder in ~/.android/sbt/exploded-aars/io.card-android-sdk-5.3.0/jni/arm64_v8a
